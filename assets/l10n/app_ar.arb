@@ -1,0 +1,12 @@
+{
+    "appTitle": "تتبع النفقات",
+    "unknownException": "حدث خطأ ما، يرجى المحاولة مرة أخرى",
+    "serverError": "حدث خطأ في الاتصال بالخادم",
+    "noInternetConnection": "لا يوجد اتصال بالانترنت",
+    "permissionDenied": "تم رفض الإذن",
+    "cacheException": "حدث خطأ أثناء القراءة / الكتابة إلى وحدة التخزين",
+    "connectionErrorMessage": "تأكد من تفعيل الواي فاي او بيانات الهاتف ثم أعد المحاولة مرة أخرى",
+    "unauthorizedError": "يجب تسجيل الدخول للوصول إلى هذه الصفحة",
+    "errorOccurred": "حدث خطأ",
+    "serviceIsDisabled": "الخدمة معطلة حاليا، برجاء المحاولة لاحقا"
+}

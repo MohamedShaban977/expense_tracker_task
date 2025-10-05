@@ -1,0 +1,125 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run expense bloc tests",
+			"type": "shell",
+			"command": "flutter test test/presentation/bloc/expense/expense_bloc_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run expense bloc tests",
+			"type": "shell",
+			"command": "flutter test test/presentation/bloc/expense/expense_bloc_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run expense bloc tests",
+			"type": "shell",
+			"command": "flutter test test/presentation/bloc/expense/expense_bloc_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run data source tests",
+			"type": "shell",
+			"command": "flutter test test/data/datasources/local/expense/expense_local_data_source_impl_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run locale data source tests",
+			"type": "shell",
+			"command": "flutter test test/data/datasources/local/locale/locale_data_source_impl_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run repository tests",
+			"type": "shell",
+			"command": "flutter test test/data/repositories/expense_repository_impl_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run locale repository tests",
+			"type": "shell",
+			"command": "flutter test test/data/repositories/locale_repository_impl_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run get_all_expenses_use_case test",
+			"type": "shell",
+			"command": "flutter test test/domain/usecases/expense/get_all_expenses_use_case_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run add_expense_use_case test",
+			"type": "shell",
+			"command": "flutter test test/domain/usecases/expense/add_expense_use_case_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run DeleteExpenseUseCase tests",
+			"type": "shell",
+			"command": "flutter test test/domain/usecases/expense/delete_expense_use_case_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run AuthenticationBloc tests",
+			"type": "shell",
+			"command": "flutter test test/presentation/pages/app_view/bloc/authentication/authentication_bloc_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Run LocaleBloc tests",
+			"type": "shell",
+			"command": "flutter test test/presentation/pages/app_view/bloc/locale/locale_bloc_test.dart",
+			"isBackground": false,
+			"problemMatcher": [
+				"$dart-code"
+			],
+			"group": "test"
+		}
+	]
+}

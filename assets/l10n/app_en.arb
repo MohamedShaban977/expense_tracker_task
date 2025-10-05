@@ -1,0 +1,12 @@
+{
+    "appTitle": "Expense Tracker",
+    "unknownException": "An unknown error occurred, please try again",
+    "serverError": "An error occurred while connecting to the server",
+    "noInternetConnection": "No internet connection",
+    "permissionDenied": "Permission denied",
+    "cacheException": "An error occurred while reading/writing to the storage unit",
+    "connectionErrorMessage": "Please make sure to activate Wi-Fi or mobile data on your phone, then try again.",
+    "unauthorizedError": "Please login to access this page",
+    "errorOccurred": "Error occurred",
+    "serviceIsDisabled": "The service is currently unavailable, please try again later"
+}

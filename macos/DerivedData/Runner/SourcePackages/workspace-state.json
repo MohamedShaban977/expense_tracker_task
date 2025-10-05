@@ -1,0 +1,83 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "file_selector_macos",
+          "kind" : "fileSystem",
+          "location" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/file_selector_macos-0.9.4+4/macos/file_selector_macos",
+          "name" : "file_selector_macos"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/file_selector_macos-0.9.4+4/macos/file_selector_macos"
+        },
+        "subpath" : "file_selector_macos"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "fluttergeneratedpluginswiftpackage",
+          "kind" : "fileSystem",
+          "location" : "/Users/mohamedshaban/StudioProjects/expense_tracker_lite/expense_tracker_lite/macos/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage",
+          "name" : "FlutterGeneratedPluginSwiftPackage"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mohamedshaban/StudioProjects/expense_tracker_lite/expense_tracker_lite/macos/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage"
+        },
+        "subpath" : "fluttergeneratedpluginswiftpackage"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "path_provider_foundation",
+          "kind" : "fileSystem",
+          "location" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.2/darwin/path_provider_foundation",
+          "name" : "path_provider_foundation"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.2/darwin/path_provider_foundation"
+        },
+        "subpath" : "path_provider_foundation"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "shared_preferences_foundation",
+          "kind" : "fileSystem",
+          "location" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation",
+          "name" : "shared_preferences_foundation"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation"
+        },
+        "subpath" : "shared_preferences_foundation"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "sqflite_darwin",
+          "kind" : "fileSystem",
+          "location" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin",
+          "name" : "sqflite_darwin"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mohamedshaban/.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin"
+        },
+        "subpath" : "sqflite_darwin"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

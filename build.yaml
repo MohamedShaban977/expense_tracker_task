@@ -1,0 +1,29 @@
+targets:
+  $default:
+    builders:
+      envied_generator|envied:
+        enabled: true
+        generate_for:
+          - lib/core/env/*_env.dart
+      flutter_gen_runner:
+        enabled: true
+        options:
+          output: lib/gen/
+      injectable_generator|injectable_builder:
+        enabled: true
+        generate_for:
+          - lib/di/*.dart
+          - lib/data/repositories/*_repository_impl.dart
+          - lib/data/datasources/**/*_data_source_impl.dart
+          - lib/data/storage/*.dart
+          - lib/domain/usecases/**/*_use_case.dart
+          - lib/presentation/pages/**
+          - lib/presentation/utils/**/*.dart
+
+global_options:
+  envied_generator|envied:
+    runs_before:
+      - build_resolvers:transitive_digests
+  injectable_generator|injectable_builder:
+    runs_before:
+      - build_resolvers:transitive_digests

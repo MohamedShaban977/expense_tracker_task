@@ -1,0 +1,24 @@
+<resources>
+    <!-- Primary -->
+    <color name="colorPrimary">#3B82F6</color>
+    <color name="colorPrimaryDark">#2563EB</color>
+    <color name="colorAccent">#3B82F6</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#F9FAFB</color>
+    <color name="colorCard">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#111827</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="textHint">#9CA3AF</color>
+
+    <!-- Icons / Borders -->
+    <color name="iconGray">#D1D5DB</color>
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Status -->
+    <color name="successGreen">#10B981</color>
+    <color name="expenseRed">#EF4444</color>
+
+</resources>
